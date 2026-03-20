@@ -1,22 +1,6 @@
 # aula_python3
 import random
 
-opcoes = ["pedra", "papel", "tesoura"]
-icones = {"pedra": "✊", "papel": "✋", "tesoura": "✌️"}
-
-placar = {"voce": 0, "computador": 0, "empates": 0}
-
-print("=" * 40)
-print("  ✊ ✋ ✌️  PEDRA, PAPEL, TESOURA!")
-print("=" * 40)
-
-while True:
-    print("\nEscolha:")
-    print("  1 - ✊ Pedra")
-    print("  2 - ✋ Papel")
-    print("  3 - ✌️  Tesoura")
-    print("  0 - Sair")
-
     escolha = input("\nSua opção: ").strip()
 
     if escolha == "0":
@@ -47,10 +31,3 @@ while True:
 
     print(f"\n  Placar → Você: {placar['voce']} | PC: {placar['computador']} | Empates: {placar['empates']}")
 
-print("\n" + "=" * 40)
-print("  Resultado final:")
-print(f"  Você:       {placar['voce']} vitória(s)")
-print(f"  Computador: {placar['computador']} vitória(s)")
-print(f"  Empates:    {placar['empates']}")
-print("=" * 40)
-print("  Obrigado por jogar! 👋")
